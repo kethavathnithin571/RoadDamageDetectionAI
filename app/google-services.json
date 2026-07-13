@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "549153304568",
+    "project_id": "roaddamagedetectionai",
+    "storage_bucket": "roaddamagedetectionai.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:549153304568:android:7eb0ad12a36770d92bf00d",
+        "android_client_info": {
+          "package_name": "com.example.roaddamagedetectionai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDlo2KAtG3axJ8Kc-wgJkHaZbB9BTNTc38"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

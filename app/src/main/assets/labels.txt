@@ -1,0 +1,8 @@
+Alligator
+Edge Cracking
+Lateral-Crack
+Longitudinal-Crack
+Ravelling
+Rutting
+Striping
+pothole
